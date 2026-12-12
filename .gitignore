@@ -1,0 +1,6 @@
+__pycache__/
+vocabulary_quest.sqlite3*
+.idea/
+.venv/
+.env
+.DS_Store
